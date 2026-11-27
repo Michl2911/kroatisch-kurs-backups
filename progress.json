@@ -10111,11 +10111,11 @@
         "gemeistert": false
       },
       "hr_de": {
-        "box": 3,
-        "faellig_am": "2026-10-13",
+        "box": 0,
+        "faellig_am": "2026-11-26",
         "gemeistert": false,
-        "richtig_in_folge": 3,
-        "falsch_gesamt": 2
+        "richtig_in_folge": 0,
+        "falsch_gesamt": 3
       }
     },
     "vw_433": {
@@ -13273,9 +13273,9 @@
     },
     "008-14": {
       "de_hr": {
-        "box": 3,
-        "faellig_am": "2026-10-13",
-        "richtig_in_folge": 3,
+        "box": 4,
+        "faellig_am": "2026-12-25",
+        "richtig_in_folge": 4,
         "falsch_gesamt": 1,
         "gemeistert": false
       },
@@ -13980,9 +13980,9 @@
         "gemeistert": false
       },
       "hr_de": {
-        "box": 3,
-        "faellig_am": "2026-10-13",
-        "richtig_in_folge": 3,
+        "box": 4,
+        "faellig_am": "2026-12-25",
+        "richtig_in_folge": 4,
         "falsch_gesamt": 1,
         "gemeistert": false
       }
@@ -14875,9 +14875,9 @@
     },
     "014-09": {
       "de_hr": {
-        "box": 4,
-        "faellig_am": "2026-10-13",
-        "richtig_in_folge": 4
+        "box": 5,
+        "faellig_am": "2027-02-24",
+        "richtig_in_folge": 5
       },
       "hr_de": {
         "box": 4,
@@ -15283,9 +15283,9 @@
     "aktueller_streak": 5,
     "laengster_streak": 43,
     "letzter_aktiver_tag": "2026-10-12",
-    "heute_datum": "2026-10-13",
-    "antworten_heute": 3,
-    "gesamt_beantwortet": 6210,
+    "heute_datum": "2026-11-26",
+    "antworten_heute": 4,
+    "gesamt_beantwortet": 6214,
     "errungenschaften": [
       {
         "id": "umfang_50",
@@ -15363,12 +15363,8 @@
     "fehler_heute": 1,
     "max_faellig_datum": "2026-10-13",
     "max_faellig_heute": 75,
-    "aktive_tage": 45,
+    "aktive_tage": 46,
     "letzte_antwortzeiten": [
-      1791781519.365017,
-      1791781527.28313,
-      1791781531.593599,
-      1791781539.832748,
       1791781546.088924,
       1791781552.29422,
       1791781556.043921,
@@ -15384,27 +15380,15 @@
       1791781622.844289,
       1791870474.928789,
       1791905035.603527,
-      1791905043.277071
+      1791905043.277071,
+      1795676798.212352,
+      1795676803.230417,
+      1795676806.8203,
+      1795676833.241956
     ]
   },
   "vokabel_sitzung": {
     "warteschlange": [
-      {
-        "id": "010-13",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "vw_432",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "014-09",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "008-14",
-        "richtung": "de_hr"
-      },
       {
         "id": "eigen_6",
         "richtung": "hr_de"
@@ -15680,10 +15664,14 @@
       {
         "id": "013-02",
         "richtung": "de_hr"
+      },
+      {
+        "id": "vw_432",
+        "richtung": "hr_de"
       }
     ],
-    "richtig": 2,
-    "gesamt": 3
+    "richtig": 5,
+    "gesamt": 7
   },
   "einpraegen_ids": [],
   "einpraegen_sitzung": {

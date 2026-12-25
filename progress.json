@@ -6212,10 +6212,10 @@
     "vw_102": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "gemeistert": false,
         "richtig_in_folge": 0,
-        "falsch_gesamt": 2
+        "falsch_gesamt": 3
       },
       "hr_de": {
         "box": 5,
@@ -6700,10 +6700,10 @@
     },
     "vw_136": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "falsch_gesamt": 4
       },
       "hr_de": {
@@ -7233,11 +7233,11 @@
     },
     "vw_173": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -7421,10 +7421,10 @@
     },
     "vw_186": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "falsch_gesamt": 3
       },
       "hr_de": {
@@ -7663,11 +7663,11 @@
     },
     "vw_203": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -8056,9 +8056,9 @@
     "vw_230": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "gemeistert": false,
-        "falsch_gesamt": 1,
+        "falsch_gesamt": 2,
         "richtig_in_folge": 0
       },
       "hr_de": {
@@ -9250,11 +9250,11 @@
         "richtig_in_folge": 1
       },
       "hr_de": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       }
     },
     "vw_315": {
@@ -9551,11 +9551,11 @@
         "richtig_in_folge": 1
       },
       "hr_de": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       }
     },
     "vw_336": {
@@ -9697,11 +9697,11 @@
         "richtig_in_folge": 1
       },
       "hr_de": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       }
     },
     "vw_346": {
@@ -9736,9 +9736,9 @@
     "vw_348": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "gemeistert": false,
-        "falsch_gesamt": 1,
+        "falsch_gesamt": 2,
         "richtig_in_folge": 0
       },
       "hr_de": {
@@ -10131,11 +10131,11 @@
     },
     "vw_375": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -10361,11 +10361,11 @@
     },
     "vw_391": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -11184,11 +11184,11 @@
         "richtig_in_folge": 0
       },
       "hr_de": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       }
     },
     "vw_449": {
@@ -11486,9 +11486,9 @@
     "vw_469": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "gemeistert": false,
-        "falsch_gesamt": 1,
+        "falsch_gesamt": 2,
         "richtig_in_folge": 0
       },
       "hr_de": {
@@ -11556,11 +11556,11 @@
     },
     "vw_474": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -11685,11 +11685,11 @@
     },
     "vw_483": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 4,
@@ -12625,11 +12625,11 @@
         "richtig_in_folge": 1
       },
       "hr_de": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       }
     },
     "vw_549": {
@@ -13040,10 +13040,10 @@
     },
     "003-14": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "falsch_gesamt": 1
       },
       "hr_de": {
@@ -13497,10 +13497,10 @@
     },
     "004-10": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "falsch_gesamt": 1
       },
       "hr_de": {
@@ -13512,10 +13512,10 @@
     },
     "004-11": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "gemeistert": false,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "falsch_gesamt": 3
       },
       "hr_de": {
@@ -14030,10 +14030,10 @@
     "006-15": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "gemeistert": false,
         "richtig_in_folge": 0,
-        "falsch_gesamt": 1
+        "falsch_gesamt": 2
       },
       "hr_de": {
         "box": 5,
@@ -15899,10 +15899,10 @@
     },
     "013-13": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-25",
         "falsch_gesamt": 3,
-        "richtig_in_folge": 0,
+        "richtig_in_folge": 1,
         "gemeistert": false
       },
       "hr_de": {
@@ -16042,9 +16042,9 @@
     "014-08": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "richtig_in_folge": 0,
-        "falsch_gesamt": 4,
+        "falsch_gesamt": 5,
         "gemeistert": false
       },
       "hr_de": {
@@ -16112,9 +16112,9 @@
     "014-13": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "richtig_in_folge": 0,
-        "falsch_gesamt": 4,
+        "falsch_gesamt": 5,
         "gemeistert": false
       },
       "hr_de": {
@@ -16212,9 +16212,9 @@
     "015-03": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
+        "faellig_am": "2026-12-24",
         "richtig_in_folge": 0,
-        "falsch_gesamt": 1,
+        "falsch_gesamt": 2,
         "gemeistert": false
       },
       "hr_de": {
@@ -16344,8 +16344,8 @@
     "015-12": {
       "de_hr": {
         "box": 0,
-        "faellig_am": "2026-12-20",
-        "falsch_gesamt": 2,
+        "faellig_am": "2026-12-24",
+        "falsch_gesamt": 3,
         "richtig_in_folge": 0,
         "gemeistert": false
       },
@@ -16492,12 +16492,12 @@
     }
   ],
   "statistik": {
-    "aktueller_streak": 4,
+    "aktueller_streak": 5,
     "laengster_streak": 43,
-    "letzter_aktiver_tag": "2026-12-23",
-    "heute_datum": "2026-12-23",
-    "antworten_heute": 57,
-    "gesamt_beantwortet": 7594,
+    "letzter_aktiver_tag": "2026-12-24",
+    "heute_datum": "2026-12-24",
+    "antworten_heute": 26,
+    "gesamt_beantwortet": 7620,
     "errungenschaften": [
       {
         "id": "umfang_50",
@@ -16590,141 +16590,41 @@
       {
         "id": "meisterschaft_250",
         "datum": "2026-12-21"
+      },
+      {
+        "id": "weihnachtslerner",
+        "datum": "2026-12-24"
       }
     ],
-    "fehler_heute": 13,
+    "fehler_heute": 9,
     "max_faellig_datum": "2026-12-09",
     "max_faellig_heute": 1237,
-    "aktive_tage": 51,
+    "aktive_tage": 52,
     "letzte_antwortzeiten": [
-      1798018640.668814,
-      1798018646.559263,
-      1798018649.46806,
-      1798018654.565976,
-      1798018658.905106,
-      1798018666.448454,
-      1798018671.284887,
-      1798018679.496119,
-      1798018686.537583,
-      1798018693.234147,
-      1798018704.366423,
-      1798018709.186661,
-      1798018713.663726,
-      1798018725.113111,
-      1798018729.307802,
-      1798018734.044051,
-      1798018745.7013,
-      1798018768.797378,
-      1798018777.26953,
-      1798018783.897262
+      1798132811.33453,
+      1798132815.145132,
+      1798132819.555376,
+      1798132823.442823,
+      1798132834.284476,
+      1798132838.233665,
+      1798132845.296223,
+      1798132849.003565,
+      1798132853.738196,
+      1798132859.955342,
+      1798132863.662411,
+      1798132870.765891,
+      1798132890.337713,
+      1798132893.729107,
+      1798132898.198602,
+      1798132904.600819,
+      1798132921.069199,
+      1798132942.93104,
+      1798132949.190544,
+      1798132957.803187
     ]
   },
   "vokabel_sitzung": {
     "warteschlange": [
-      {
-        "id": "006-15",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_203",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_483",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_548",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "004-10",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "015-03",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_173",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_469",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_448",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "014-13",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_391",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_335",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "013-13",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_314",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "vw_186",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_102",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_348",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "014-08",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_375",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "003-14",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_474",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_345",
-        "richtung": "hr_de"
-      },
-      {
-        "id": "015-12",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "004-11",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_136",
-        "richtung": "de_hr"
-      },
-      {
-        "id": "vw_230",
-        "richtung": "de_hr"
-      },
       {
         "id": "vw_123",
         "richtung": "de_hr"
@@ -17548,10 +17448,46 @@
       {
         "id": "vw_532",
         "richtung": "de_hr"
+      },
+      {
+        "id": "006-15",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "015-03",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "vw_469",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "014-13",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "vw_102",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "vw_348",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "014-08",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "015-12",
+        "richtung": "de_hr"
+      },
+      {
+        "id": "vw_230",
+        "richtung": "de_hr"
       }
     ],
-    "richtig": 1005,
-    "gesamt": 1278
+    "richtig": 1022,
+    "gesamt": 1304
   },
   "einpraegen_ids": [],
   "einpraegen_sitzung": {

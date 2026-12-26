@@ -6512,11 +6512,11 @@
     },
     "vw_123": {
       "de_hr": {
-        "box": 0,
-        "faellig_am": "2026-12-20",
+        "box": 1,
+        "faellig_am": "2026-12-26",
         "gemeistert": false,
         "falsch_gesamt": 1,
-        "richtig_in_folge": 0
+        "richtig_in_folge": 1
       },
       "hr_de": {
         "box": 5,
@@ -16495,9 +16495,9 @@
     "aktueller_streak": 5,
     "laengster_streak": 43,
     "letzter_aktiver_tag": "2026-12-24",
-    "heute_datum": "2026-12-24",
-    "antworten_heute": 26,
-    "gesamt_beantwortet": 7620,
+    "heute_datum": "2026-12-25",
+    "antworten_heute": 1,
+    "gesamt_beantwortet": 7621,
     "errungenschaften": [
       {
         "id": "umfang_50",
@@ -16596,12 +16596,11 @@
         "datum": "2026-12-24"
       }
     ],
-    "fehler_heute": 9,
+    "fehler_heute": 0,
     "max_faellig_datum": "2026-12-09",
     "max_faellig_heute": 1237,
-    "aktive_tage": 52,
+    "aktive_tage": 53,
     "letzte_antwortzeiten": [
-      1798132811.33453,
       1798132815.145132,
       1798132819.555376,
       1798132823.442823,
@@ -16620,15 +16619,12 @@
       1798132921.069199,
       1798132942.93104,
       1798132949.190544,
-      1798132957.803187
+      1798132957.803187,
+      1798229982.101036
     ]
   },
   "vokabel_sitzung": {
     "warteschlange": [
-      {
-        "id": "vw_123",
-        "richtung": "de_hr"
-      },
       {
         "id": "vw_059",
         "richtung": "de_hr"
@@ -17486,8 +17482,8 @@
         "richtung": "de_hr"
       }
     ],
-    "richtig": 1022,
-    "gesamt": 1304
+    "richtig": 1023,
+    "gesamt": 1305
   },
   "einpraegen_ids": [],
   "einpraegen_sitzung": {

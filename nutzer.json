@@ -20,5 +20,17 @@
       "nachrichten_medien"
     ],
     "rolle": "erweitert"
+  },
+  {
+    "id": "demo",
+    "anzeigename": "Demo",
+    "passwort_hash": "scrypt:32768:8:1$HZNRqdhxim2ISEDb$c246e09a7b6bdd469aeb5a364029916f196488263172f9bdf44468fd6f72f10ea710102934f2c31711eaf056eb2eef0254115208e17d3acd3424ffb997382e74",
+    "progress_datei": "progress_demo.json",
+    "kursgruppen": [
+      "haupt",
+      "kroatisch_a1"
+    ],
+    "rolle": "nutzer",
+    "geschuetzt": true
   }
 ]

@@ -1,0 +1,939 @@
+{
+  "meta": {
+    "beschreibung": "Lernstand fuer diesen Nutzer.",
+    "letztes_update": null
+  },
+  "vorwissen": [
+    {
+      "id": "vw_001",
+      "de": "Januar",
+      "hr": "siječanj"
+    },
+    {
+      "id": "vw_002",
+      "de": "Februar",
+      "hr": "veljača"
+    },
+    {
+      "id": "vw_003",
+      "de": "März",
+      "hr": "ožujak"
+    },
+    {
+      "id": "vw_004",
+      "de": "April",
+      "hr": "travanj"
+    },
+    {
+      "id": "vw_005",
+      "de": "Mai",
+      "hr": "svibanj"
+    },
+    {
+      "id": "vw_006",
+      "de": "Juni",
+      "hr": "lipanj"
+    },
+    {
+      "id": "vw_007",
+      "de": "Juli",
+      "hr": "srpanj"
+    },
+    {
+      "id": "vw_008",
+      "de": "August",
+      "hr": "kolovoz"
+    },
+    {
+      "id": "vw_009",
+      "de": "September",
+      "hr": "rujan"
+    },
+    {
+      "id": "vw_010",
+      "de": "Oktober",
+      "hr": "listopad"
+    },
+    {
+      "id": "vw_011",
+      "de": "November",
+      "hr": "studeni"
+    },
+    {
+      "id": "vw_012",
+      "de": "Dezember",
+      "hr": "prosinac"
+    },
+    {
+      "id": "vw_013",
+      "de": "Frühling",
+      "hr": "proljeće"
+    },
+    {
+      "id": "vw_014",
+      "de": "Sommer",
+      "hr": "ljeto"
+    },
+    {
+      "id": "vw_015",
+      "de": "Herbst",
+      "hr": "jesen"
+    },
+    {
+      "id": "vw_016",
+      "de": "Winter",
+      "hr": "zima"
+    },
+    {
+      "id": "vw_017",
+      "de": "Zahl",
+      "hr": "broj"
+    },
+    {
+      "id": "vw_018",
+      "de": "Eins",
+      "hr": "jedan"
+    },
+    {
+      "id": "vw_019",
+      "de": "Zwei",
+      "hr": "dva"
+    },
+    {
+      "id": "vw_020",
+      "de": "Drei",
+      "hr": "tri"
+    },
+    {
+      "id": "vw_021",
+      "de": "Vier",
+      "hr": "četiri"
+    },
+    {
+      "id": "vw_022",
+      "de": "Fünf",
+      "hr": "pet"
+    },
+    {
+      "id": "vw_023",
+      "de": "Sechs",
+      "hr": "šest"
+    },
+    {
+      "id": "vw_024",
+      "de": "Sieben",
+      "hr": "sedam"
+    },
+    {
+      "id": "vw_025",
+      "de": "Acht",
+      "hr": "osam"
+    },
+    {
+      "id": "vw_026",
+      "de": "Neun",
+      "hr": "devet"
+    },
+    {
+      "id": "vw_027",
+      "de": "Zehn",
+      "hr": "deset"
+    },
+    {
+      "id": "vw_028",
+      "de": "Elf",
+      "hr": "jedanaest"
+    },
+    {
+      "id": "vw_029",
+      "de": "Zwölf",
+      "hr": "dvanaest"
+    },
+    {
+      "id": "vw_030",
+      "de": "Dreizehn",
+      "hr": "trinaest"
+    },
+    {
+      "id": "vw_031",
+      "de": "Vierzehn",
+      "hr": "četrinaest"
+    },
+    {
+      "id": "vw_032",
+      "de": "Fünfzehn",
+      "hr": "petnaest"
+    },
+    {
+      "id": "vw_033",
+      "de": "Sechzehn",
+      "hr": "šestnaest"
+    },
+    {
+      "id": "vw_034",
+      "de": "Siebzehn",
+      "hr": "sedamnaest"
+    },
+    {
+      "id": "vw_035",
+      "de": "Achtzehn",
+      "hr": "osamnaest"
+    },
+    {
+      "id": "vw_036",
+      "de": "Neunzehn",
+      "hr": "devetnaest"
+    },
+    {
+      "id": "vw_037",
+      "de": "Zwanzig",
+      "hr": "dvadeset"
+    },
+    {
+      "id": "vw_038",
+      "de": "Hundert",
+      "hr": "sto"
+    },
+    {
+      "id": "vw_039",
+      "de": "Tausend",
+      "hr": "tisuća"
+    },
+    {
+      "id": "vw_040",
+      "de": "Erster",
+      "hr": "prvi"
+    },
+    {
+      "id": "vw_041",
+      "de": "Zweiter",
+      "hr": "drugi"
+    },
+    {
+      "id": "vw_042",
+      "de": "Dritter",
+      "hr": "treći"
+    },
+    {
+      "id": "vw_043",
+      "de": "Vierter",
+      "hr": "četvrti"
+    },
+    {
+      "id": "vw_044",
+      "de": "Fünfter",
+      "hr": "peti"
+    },
+    {
+      "id": "vw_045",
+      "de": "Sechster",
+      "hr": "šesti"
+    },
+    {
+      "id": "vw_046",
+      "de": "Siebter",
+      "hr": "sedmi"
+    },
+    {
+      "id": "vw_047",
+      "de": "Achter",
+      "hr": "osmi"
+    },
+    {
+      "id": "vw_048",
+      "de": "Neunter",
+      "hr": "deveti"
+    },
+    {
+      "id": "vw_049",
+      "de": "Zehnter",
+      "hr": "deseti"
+    },
+    {
+      "id": "vw_050",
+      "de": "einmal",
+      "hr": "jedanput"
+    },
+    {
+      "id": "vw_051",
+      "de": "Fremdsprache",
+      "hr": "strani jezik"
+    },
+    {
+      "id": "vw_052",
+      "de": "Kroate",
+      "hr": "Hrvat"
+    },
+    {
+      "id": "vw_053",
+      "de": "Kroatin",
+      "hr": "Hrvatica"
+    },
+    {
+      "id": "vw_054",
+      "de": "Land",
+      "hr": "zemlja"
+    },
+    {
+      "id": "vw_055",
+      "de": "Sprache",
+      "hr": "jezik"
+    },
+    {
+      "id": "vw_056",
+      "de": "Österreich",
+      "hr": "Austrija"
+    },
+    {
+      "id": "vw_057",
+      "de": "Farbe",
+      "hr": "Boja"
+    },
+    {
+      "id": "vw_058",
+      "de": "blau",
+      "hr": "plava"
+    },
+    {
+      "id": "vw_059",
+      "de": "braun",
+      "hr": "smeđa"
+    },
+    {
+      "id": "vw_060",
+      "de": "bunt",
+      "hr": "šarena"
+    }
+  ],
+  "abgeschlossene_lektionen": [],
+  "bestandene_tests": [],
+  "gelernte_vokabel_ids": [],
+  "karteikasten": {
+    "vw_001": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_002": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_003": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_004": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_005": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_006": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_007": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_008": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_009": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_010": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_011": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_012": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_013": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_014": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_015": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_016": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_017": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_018": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_019": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_020": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_021": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_022": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_023": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_024": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_025": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_026": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_027": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_028": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_029": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_030": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_031": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_032": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_033": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_034": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_035": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_036": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_037": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_038": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_039": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_040": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_041": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_042": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_043": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_044": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_045": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_046": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_047": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_048": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_049": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_050": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_051": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_052": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_053": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_054": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_055": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_056": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_057": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_058": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_059": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    },
+    "vw_060": {
+      "de_hr": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      },
+      "hr_de": {
+        "box": 4,
+        "faellig_am": "2027-01-25"
+      }
+    }
+  },
+  "karteikasten_einstellungen": {
+    "intervalle_tage": [
+      1,
+      3,
+      9,
+      29,
+      90
+    ]
+  },
+  "eigene_vokabeln": [],
+  "einpraegen_ids": [],
+  "statistik": {
+    "aktueller_streak": 0,
+    "laengster_streak": 0,
+    "letzter_aktiver_tag": null,
+    "heute_datum": null,
+    "antworten_heute": 0,
+    "fehler_heute": 0,
+    "gesamt_beantwortet": 0,
+    "aktive_tage": 0,
+    "letzte_antwortzeiten": [],
+    "max_faellig_datum": null,
+    "max_faellig_heute": 0,
+    "errungenschaften": [],
+    "errungenschaften_version": 2
+  }
+}
